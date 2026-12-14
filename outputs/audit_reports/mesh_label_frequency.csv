@@ -1,0 +1,1718 @@
+finding_label,report_count,percentage
+normal,1391,35.17
+lung/hypoinflation,244,6.17
+lung/hyperdistention,164,4.15
+cardiomegaly,157,3.97
+cardiomegaly/mild,135,3.41
+aorta/tortuous,126,3.19
+spine/degenerative,115,2.91
+thoracic vertebrae/degenerative,114,2.88
+granulomatous disease,98,2.48
+atherosclerosis/aorta,97,2.45
+no indexing,95,2.4
+thoracic vertebrae/degenerative/mild,94,2.38
+technical quality of image unsatisfactory,86,2.17
+calcinosis/aorta,69,1.74
+markings/bronchovascular,68,1.72
+"aorta, thoracic/tortuous",59,1.49
+"catheters, indwelling/right",54,1.37
+emphysema,54,1.37
+pulmonary congestion,52,1.31
+pulmonary atelectasis/base/left,51,1.29
+"pulmonary disease, chronic obstructive",50,1.26
+spondylosis/thoracic vertebrae,49,1.24
+spine/degenerative/mild,48,1.21
+cardiomegaly/borderline,47,1.19
+opacity/lung/base/left,46,1.16
+pulmonary atelectasis/base/bilateral,44,1.11
+lung/hyperdistention/mild,40,1.01
+implanted medical device/left,38,0.96
+diaphragm/right/elevated,38,0.96
+implanted medical device,37,0.94
+"catheters, indwelling/left",37,0.94
+pleural effusion/bilateral/small,33,0.83
+aorta/tortuous/mild,32,0.81
+opacity/lung/base/bilateral,32,0.81
+"aorta, thoracic/tortuous/mild",30,0.76
+lung/hypoinflation/mild,30,0.76
+"catheters, indwelling",30,0.76
+cicatrix/lung/base/left,29,0.73
+diaphragm/bilateral/flattened,28,0.71
+pulmonary atelectasis,27,0.68
+osteophyte/thoracic vertebrae/multiple,27,0.68
+pulmonary emphysema,26,0.66
+cardiac shadow/enlarged,26,0.66
+pulmonary atelectasis/base/right,25,0.63
+"atherosclerosis/aorta, thoracic",25,0.63
+cardiomegaly/moderate,25,0.63
+diaphragm/left/elevated,24,0.61
+calcinosis/lung/hilum/lymph nodes/right,24,0.61
+surgical instruments/mediastinum,22,0.56
+diaphragmatic eventration/right,22,0.56
+pleural effusion/bilateral,22,0.56
+calcinosis/mediastinum/lymph nodes,22,0.56
+arthritis,21,0.53
+cicatrix/lung/apex/bilateral,20,0.51
+pleural effusion/left/small,20,0.51
+"hernia, hiatal",20,0.51
+calcinosis/lung/hilum/lymph nodes,19,0.48
+pulmonary atelectasis/base/bilateral/mild,19,0.48
+"calcinosis/aorta, thoracic",18,0.46
+calcified granuloma/lung/upper lobe/left,18,0.46
+opacity/lung/middle lobe/right,18,0.46
+diaphragm/flattened,18,0.46
+surgical instruments,18,0.46
+scoliosis/thoracic vertebrae,17,0.43
+calcinosis/lung/hilum/lymph nodes/left,17,0.43
+pulmonary congestion/mild,17,0.43
+pleural effusion/right/small,17,0.43
+calcified granuloma/lung/lingula,17,0.43
+surgical instruments/abdomen/right,17,0.43
+calcified granuloma,17,0.43
+thoracic vertebrae/degenerative/multiple,17,0.43
+"bone diseases, metabolic",17,0.43
+opacity/lung/lingula,16,0.4
+costophrenic angle/bilateral/blunted,16,0.4
+calcified granuloma/multiple,16,0.4
+pulmonary atelectasis/base/left/mild,16,0.4
+deformity/thoracic vertebrae,16,0.4
+calcified granuloma/lung/base/right,16,0.4
+cicatrix/lung/lingula,16,0.4
+opacity/lung/base/right,16,0.4
+kyphosis/thoracic vertebrae,16,0.4
+medical device,15,0.38
+airspace disease/lung/base/bilateral,15,0.38
+opacity/lung/base/bilateral/streaky,14,0.35
+scoliosis,14,0.35
+calcified granuloma/lung/middle lobe/right,14,0.35
+"hernia, hiatal/large",14,0.35
+scoliosis/thoracic vertebrae/right/mild,14,0.35
+pleural effusion/right,14,0.35
+calcified granuloma/lung/lower lobe/right,14,0.35
+pulmonary atelectasis/lingula,14,0.35
+airspace disease/lung/base/left,13,0.33
+diaphragm/right/elevated/mild,13,0.33
+calcinosis/mediastinum,13,0.33
+calcified granuloma/lung/upper lobe/right,13,0.33
+calcified granuloma/scattered/multiple,13,0.33
+scoliosis/lumbar vertebrae,12,0.3
+opacity/lung/base/left/streaky,12,0.3
+scoliosis/thoracic vertebrae/right,12,0.3
+calcified granuloma/lung/lower lobe/left,12,0.3
+mediastinum/prominent,12,0.3
+pulmonary atelectasis/base/right/mild,12,0.3
+opacity/lung/lower lobe/right,12,0.3
+calcified granuloma/lung/base/left,12,0.3
+pulmonary edema,11,0.28
+thoracic vertebrae/degenerative/moderate,11,0.28
+cardiomegaly/severe,11,0.28
+calcinosis/lymph nodes,11,0.28
+cardiac shadow/enlarged/mild,11,0.28
+airspace disease/lung/base/right,11,0.28
+pulmonary atelectasis/middle lobe/right,11,0.28
+pulmonary atelectasis/lower lobe/right,11,0.28
+markings/lung/interstitial/chronic,11,0.28
+costophrenic angle/right/blunted,11,0.28
+calcified granuloma/scattered,10,0.25
+"fractures, bone/thoracic vertebrae",10,0.25
+calcinosis/lung/hilum/left,10,0.25
+pulmonary edema/interstitial/mild,10,0.25
+pulmonary edema/interstitial,10,0.25
+nodule/lung/lower lobe/right,10,0.25
+surgical instruments/abdomen,10,0.25
+markings/lung/interstitial/prominent,10,0.25
+calcinosis/blood vessels,10,0.25
+calcinosis/lung/hilum/right,10,0.25
+pulmonary atelectasis/lower lobe/left,10,0.25
+granulomatous disease/chronic,10,0.25
+pneumonia/lower lobe/right,10,0.25
+pleural effusion/left,9,0.23
+"tube, inserted/trachea, carina",9,0.23
+pulmonary atelectasis/base,9,0.23
+nodule/lung/lower lobe/left,9,0.23
+deformity/thoracic vertebrae/mild,9,0.23
+spinal fusion/cervical vertebrae,9,0.23
+cicatrix/lung/upper lobe/left,9,0.23
+calcified granuloma/lung/left,9,0.23
+airspace disease/lung/lower lobe/left,9,0.23
+"tube, inserted",9,0.23
+"fractures, bone/ribs/left/healed",9,0.23
+cicatrix/lung/base/bilateral,9,0.23
+nodule/lung/lingula,9,0.23
+costophrenic angle/left/blunted,9,0.23
+cicatrix/lung/base/left/mild,8,0.2
+"lung, hyperlucent",8,0.2
+calcified granuloma/lung/hilum/right,8,0.2
+pneumonia/upper lobe/right,8,0.2
+osteophyte/thoracic vertebrae/degenerative,8,0.2
+lung/azygos lobe,8,0.2
+epicardial fat/prominent,8,0.2
+markings/lung/interstitial,8,0.2
+pneumonia/lower lobe/left,7,0.18
+costophrenic angle/right/blunted/mild,7,0.18
+thoracic vertebrae/degenerative/multiple/mild,7,0.18
+implanted medical device/aortic valve,7,0.18
+nodule/lung/upper lobe/right,7,0.18
+"hypertension, pulmonary",7,0.18
+osteophyte/thoracic vertebrae/anterior/multiple,7,0.18
+markings/bronchovascular/mild,7,0.18
+opacity/lung/bilateral/interstitial/diffuse,7,0.18
+lung/hypoinflation/severe,7,0.18
+stents/coronary vessels,7,0.18
+airspace disease/lung/lower lobe/right,7,0.18
+pulmonary atelectasis/upper lobe/left,7,0.18
+surgical instruments/right,7,0.18
+"tube, inserted/trachea",7,0.18
+costophrenic angle/bilateral/blunted/mild,7,0.18
+calcified granuloma/lung/bilateral/multiple,7,0.18
+spine/degenerative/diffuse,7,0.18
+opacity/lung/base/bilateral/interstitial,7,0.18
+heart failure,7,0.18
+cardiac shadow/enlarged/moderate,7,0.18
+cicatrix/lung,7,0.18
+cicatrix/lung/middle lobe/right,7,0.18
+opacity/lung/base/left/mild,6,0.15
+deformity/thoracic vertebrae/multiple,6,0.15
+nodule/lung/bilateral/multiple,6,0.15
+osteophyte/thoracic vertebrae/multiple/small,6,0.15
+spine/degenerative/multiple,6,0.15
+surgical instruments/left,6,0.15
+scoliosis/thoracic vertebrae/mild,6,0.15
+opacity/lung/right,6,0.15
+opacity/lung/interstitial,6,0.15
+markings/lung/interstitial/scattered/irregular/chronic,6,0.15
+thickening/pleura,6,0.15
+"hernia, hiatal/moderate",6,0.15
+"bone diseases, metabolic/thoracic vertebrae",6,0.15
+kyphosis/severe,6,0.15
+"fractures, bone/ribs/right",6,0.15
+opacity/lung/lower lobe/bilateral,6,0.15
+opacity/lung/upper lobe/right,6,0.15
+spinal fusion/cervical vertebrae/anterior,6,0.15
+opacity/lung/upper lobe/left,6,0.15
+calcinosis/lung/hilum,6,0.15
+kyphosis/thoracic vertebrae/severe,6,0.15
+thickening/pleura/right,6,0.15
+scoliosis/right/mild,6,0.15
+opacity/lung/bilateral/interstitial,6,0.15
+opacity/lung/base/left/patchy,6,0.15
+thoracic vertebrae/scattered/degenerative,6,0.15
+opacity/lung/base/bilateral/streaky/mild,6,0.15
+density/lung/lingula,6,0.15
+pulmonary atelectasis/right,6,0.15
+calcinosis/lymph nodes/right/paratracheal,5,0.13
+implanted medical device/heart,5,0.13
+"fractures, bone/ribs/left/multiple/healed",5,0.13
+calcified granuloma/lung/apex/right,5,0.13
+scoliosis/thoracic vertebrae/left/mild,5,0.13
+calcinosis/lung/hilum/lymph nodes/bilateral,5,0.13
+"calcinosis/trachea, carina/lymph nodes",5,0.13
+cicatrix/lung/base/right,5,0.13
+diaphragm/left/elevated/mild,5,0.13
+pleural effusion/right/moderate,5,0.13
+arthritis/spine,5,0.13
+"fractures, bone/ribs/bilateral/multiple/healed",5,0.13
+pleural effusion/left/large,5,0.13
+deformity/ribs/right,5,0.13
+pulmonary atelectasis/left,5,0.13
+opacity/lung/hilum/right,5,0.13
+opacity/lung/lower lobe/left,5,0.13
+surgical instruments/thorax,5,0.13
+pleural effusion/right/large,5,0.13
+infiltrate/lung/base/bilateral,5,0.13
+scoliosis/mild,5,0.13
+calcified granuloma/bilateral/multiple,5,0.13
+infiltrate/lung/base/left,5,0.13
+cicatrix/lung/upper lobe/right,5,0.13
+lung/interstitial/prominent,5,0.13
+spinal fusion/thoracic vertebrae,5,0.13
+"bone diseases, metabolic/spine",5,0.13
+airspace disease/lung/base/bilateral/mild,5,0.13
+thickening/pleura/apex/bilateral,5,0.13
+thickening/pleura/left,5,0.13
+implanted medical device/right,5,0.13
+spondylosis/mild,5,0.13
+deformity/ribs/right/multiple,5,0.13
+lung/hilum/lymph nodes/bilateral/enlarged,5,0.13
+mediastinum/prominent/mild,5,0.13
+nodule/lung/middle lobe/right,5,0.13
+emphysema/mild,5,0.13
+scoliosis/thoracic vertebrae/left,5,0.13
+opacity/lung/apex/right,5,0.13
+opacity/retrocardiac,5,0.13
+infiltrate/lung/lower lobe/right,5,0.13
+cicatrix/lung/apex/right,5,0.13
+"fractures, bone/ribs/right/multiple/healed",5,0.13
+lung/bilateral/hyperdistention,5,0.13
+foreign bodies/thorax/left,5,0.13
+breast implants/bilateral,4,0.1
+infiltrate/lung/base/left/mild,4,0.1
+airspace disease/lung/middle lobe/right,4,0.1
+opacity/lung/base/bilateral/mild,4,0.1
+pulmonary artery/enlarged,4,0.1
+costophrenic angle/left/blunted/mild,4,0.1
+cystic fibrosis,4,0.1
+implanted medical device/humerus/right,4,0.1
+cicatrix/lung/lower lobe/left,4,0.1
+lumbar vertebrae/degenerative/multiple/mild,4,0.1
+pleural effusion/left/moderate,4,0.1
+density/lung/middle lobe/right/round,4,0.1
+calcinosis/lung/lingula,4,0.1
+cardiac shadow/enlarged/severe,4,0.1
+surgical instruments/lung/hilum/right,4,0.1
+shoulder/right/degenerative,4,0.1
+deformity/thoracic vertebrae/anterior/mild,4,0.1
+pulmonary atelectasis/middle lobe/right/mild,4,0.1
+opacity/lung,4,0.1
+opacity/lung/lower lobe/right/patchy,4,0.1
+pulmonary atelectasis/bilateral,4,0.1
+scoliosis/lumbar vertebrae/left,4,0.1
+nipple shadow/bilateral,4,0.1
+opacity/lung/hilum/left,4,0.1
+pleural effusion/base/left,4,0.1
+"fractures, bone/ribs/right/healed",4,0.1
+granuloma/lung/upper lobe/left,4,0.1
+density/lung/base/right,4,0.1
+osteophyte/thoracic vertebrae,4,0.1
+diaphragmatic eventration/left,4,0.1
+pneumonia,4,0.1
+"hyperostosis, diffuse idiopathic skeletal/thoracic vertebrae",4,0.1
+pleural effusion/posterior,4,0.1
+lung/hilum/enlarged,4,0.1
+opacity/lung/base/right/patchy,4,0.1
+lung/hilum/prominent,4,0.1
+opacity/lung/upper lobe/left/round,4,0.1
+thoracic vertebrae/degenerative/severe,4,0.1
+aorta/prominent,4,0.1
+markings/lung/interstitial/prominent/mild,4,0.1
+thickening/pleura/apex/bilateral/mild,4,0.1
+thickening/pleura/bilateral,4,0.1
+opacity,4,0.1
+deformity/lumbar vertebrae,4,0.1
+pulmonary edema/mild,4,0.1
+nodule/lung/hilum/right,4,0.1
+nodule/lung/base/right,4,0.1
+"lung diseases, interstitial",4,0.1
+granuloma/lung/lower lobe/left,4,0.1
+density/lung/apex/right,4,0.1
+consolidation/lung/lower lobe/left,4,0.1
+pulmonary atelectasis/base/bilateral/patchy,4,0.1
+density/lung/base/left,4,0.1
+pulmonary emphysema/severe,4,0.1
+"hernia, hiatal/small",4,0.1
+granuloma/lung/lingula,4,0.1
+pulmonary atelectasis/upper lobe/right,4,0.1
+"fractures, bone/sternum",4,0.1
+pericardial effusion,4,0.1
+density/lung/lower lobe/left,4,0.1
+lung/apex/bilateral/obscured,4,0.1
+implanted medical device/thorax/left,4,0.1
+lung/bilateral/hypoinflation,4,0.1
+costophrenic angle/blunted,4,0.1
+consolidation/lung/lower lobe/right,3,0.08
+spondylosis/thoracic vertebrae/mild,3,0.08
+opacity/lung/base/bilateral/multiple,3,0.08
+airspace disease/lung/lower lobe/bilateral,3,0.08
+calcified granuloma/lung/hilum/right/multiple,3,0.08
+granuloma/lung/middle lobe/right,3,0.08
+stents/aorta,3,0.08
+shoulder/degenerative,3,0.08
+stents,3,0.08
+cicatrix/pleura/apex/bilateral,3,0.08
+aortic aneurysm,3,0.08
+lung/hilum/left/prominent,3,0.08
+pulmonary atelectasis/lingula/focal,3,0.08
+pulmonary atelectasis/lower lobe/bilateral,3,0.08
+airspace disease/lung/upper lobe/right,3,0.08
+pneumothorax/right,3,0.08
+stents/abdomen/right,3,0.08
+density/mediastinum,3,0.08
+deformity/ribs/left,3,0.08
+calcinosis/lymph nodes/small,3,0.08
+diaphragm/left/obscured,3,0.08
+density/thorax/round/multiple,3,0.08
+"tube, inserted/abdomen",3,0.08
+calcified granuloma/lung/upper lobe/left/small,3,0.08
+"fractures, bone/clavicle/left/healed",3,0.08
+"fractures, bone/ribs/left/anterior/multiple",3,0.08
+pleural effusion/base/left/small,3,0.08
+granuloma/multiple,3,0.08
+deformity/clavicle/right,3,0.08
+funnel chest/mild,3,0.08
+lung/hilum/bilateral/prominent,3,0.08
+deformity/ribs/right/multiple/healed,3,0.08
+"fractures, bone/humerus/right",3,0.08
+atherosclerosis/aorta/mild,3,0.08
+heart/right/obscured,3,0.08
+deformity/ribs/right/posterior,3,0.08
+cicatrix/lung/right,3,0.08
+osteophyte/thoracic vertebrae/degenerative/mild,3,0.08
+"fractures, bone/lumbar vertebrae",3,0.08
+calcified granuloma/lung/lower lobe/left/small,3,0.08
+opacity/lung/interstitial/mild,3,0.08
+pectus carinatum,3,0.08
+infiltrate/lung/base/bilateral/interstitial,3,0.08
+pneumothorax/apex/right/moderate,3,0.08
+calcified granuloma/bilateral/scattered/multiple,3,0.08
+"lung diseases, interstitial/chronic",3,0.08
+calcinosis/lung/upper lobe/right,3,0.08
+calcinosis/lung/upper lobe/left,3,0.08
+opacity/lung/upper lobe/right/focal,3,0.08
+scoliosis/lumbar vertebrae/left/mild,3,0.08
+opacity/lung/base/bilateral/patchy,3,0.08
+scoliosis/lumbar vertebrae/right/mild,3,0.08
+airspace disease/lung/base/left/mild,3,0.08
+nodule/lung/right,3,0.08
+density/lung/right,3,0.08
+calcinosis/lung/lower lobe/left,3,0.08
+mastectomy/left,3,0.08
+spine/degenerative/chronic,3,0.08
+density/retrocardiac,3,0.08
+shoulder/bilateral/degenerative,3,0.08
+deformity/clavicle/left,3,0.08
+opacity/lung/base,3,0.08
+opacity/lung/upper lobe/right/round,3,0.08
+cicatrix,3,0.08
+pulmonary congestion/bilateral,3,0.08
+lumbar vertebrae/degenerative/multiple,3,0.08
+calcinosis/aorta/mild,3,0.08
+cicatrix/lung/base/left/small,3,0.08
+airspace disease/lung/base/right/mild,3,0.08
+sarcoidosis,3,0.08
+calcified granuloma/lung/lower lobe/left/multiple,3,0.08
+pulmonary fibrosis,3,0.08
+cicatrix/lung/base/right/mild,3,0.08
+pneumonectomy/lung/upper lobe/left,3,0.08
+spondylosis,3,0.08
+atherosclerosis,3,0.08
+deformity/spine,3,0.08
+diaphragm/posterior/flattened,3,0.08
+consolidation/lung/base/right,3,0.08
+heart/left/obscured,3,0.08
+pneumoperitoneum,3,0.08
+opacity/lung/left,3,0.08
+pulmonary atelectasis/focal,3,0.08
+nodule/lung/base/left,3,0.08
+calcinosis/lung/scattered/multiple,3,0.08
+opacity/lung/apex/bilateral,3,0.08
+spinal fusion/lumbar vertebrae,3,0.08
+deformity/thoracic vertebrae/anterior/multiple,3,0.08
+pulmonary atelectasis/base/left/patchy,3,0.08
+infiltrate/lung/lower lobe/left,3,0.08
+granuloma/lung/lower lobe/right,3,0.08
+calcinosis/lung/right,3,0.08
+mastectomy/right,3,0.08
+density/thorax/left,3,0.08
+calcified granuloma/lung/hilum/left,3,0.08
+density/lung/upper lobe/right/round,3,0.08
+opacity/lung/middle lobe/right/round,3,0.08
+cardiac shadow/enlarged/borderline,3,0.08
+deformity/thoracic vertebrae/anterior,3,0.08
+granuloma/scattered/multiple,3,0.08
+diaphragm/bilateral/elevated,3,0.08
+cicatrix/pleura/right,3,0.08
+density/lung/lower lobe/right,3,0.08
+surgical instruments/breast/left,3,0.08
+thoracic vertebrae/degenerative/chronic,3,0.08
+density/lung/middle lobe/right,3,0.08
+epicardial fat/left/prominent,3,0.08
+infiltrate/lung/base/bilateral/mild,3,0.08
+pneumothorax/apex/right/small,3,0.08
+pleural effusion/small,3,0.08
+cardiac shadow/borderline,3,0.08
+heart failure/mild,3,0.08
+infiltrate/lung/lower lobe/right/patchy,3,0.08
+"fractures, bone/ribs/healed",3,0.08
+deformity/thorax,3,0.08
+markings/lung/base/bilateral/interstitial,3,0.08
+opacity/lung/middle lobe/right/patchy,3,0.08
+opacity/lung/middle lobe/bilateral/interstitial,3,0.08
+granuloma/lung/upper lobe/right,3,0.08
+pneumonia/middle lobe/right,3,0.08
+nodule/lung/upper lobe/left/multiple/small,2,0.05
+infiltrate/lung/middle lobe/right/patchy,2,0.05
+opacity/lung/bilateral/scattered,2,0.05
+blister/lung/upper lobe/bilateral,2,0.05
+consolidation/lung/base/bilateral,2,0.05
+opacity/lung/base/bilateral/patchy/streaky,2,0.05
+opacity/lung/hilum/left/round,2,0.05
+pleural effusion/right/focal,2,0.05
+calcified granuloma/lung/right/small,2,0.05
+"fractures, bone/ribs/left/chronic",2,0.05
+shift/mediastinum,2,0.05
+nodule/lung/upper lobe/right/small,2,0.05
+pulmonary atelectasis/base/patchy,2,0.05
+opacity/lung/hilum/prominent,2,0.05
+opacity/lung/upper lobe/right/round/small,2,0.05
+calcinosis/lung/base/right,2,0.05
+lucency/ribs/left/posterior,2,0.05
+deformity/ribs/right/chronic,2,0.05
+lung/hyperdistention/moderate,2,0.05
+calcinosis/aorta/severe,2,0.05
+markings/lung/base/bilateral/bronchovascular,2,0.05
+mediastinum/lymph nodes/enlarged,2,0.05
+cicatrix/lung/base/bilateral/mild,2,0.05
+pulmonary atelectasis/middle lobe/right/focal,2,0.05
+pneumothorax/left,2,0.05
+opacity/costophrenic angle/left,2,0.05
+sclerosis/thoracic vertebrae,2,0.05
+airspace disease/lung/left,2,0.05
+foreign bodies/breast,2,0.05
+airspace disease/lung/lower lobe/left/patchy,2,0.05
+deformity/lumbar vertebrae/severe,2,0.05
+calcified granuloma/lung/base/left/small,2,0.05
+thickening/bronchovascular,2,0.05
+bronchiectasis,2,0.05
+opacity/lung/upper lobe/hilum/left,2,0.05
+pneumonia/upper lobe/left,2,0.05
+thickening/pleura/apex/left,2,0.05
+pneumothorax/right/small,2,0.05
+lucency/lung/apex/bilateral,2,0.05
+consolidation/lung/base/left,2,0.05
+deformity/ribs/posterior,2,0.05
+cicatrix/lung/apex/bilateral/mild,2,0.05
+volume loss/lung/right,2,0.05
+granuloma/lung/right,2,0.05
+pulmonary atelectasis/base/mild,2,0.05
+surgical instruments/heart,2,0.05
+foreign bodies/breast/left,2,0.05
+density/round,2,0.05
+pneumothorax,2,0.05
+nodule/lung/apex/right,2,0.05
+"fractures, bone",2,0.05
+airspace disease/lung/lower lobe/right/patchy,2,0.05
+pulmonary atelectasis/hilum/right/mild,2,0.05
+markings/lung/interstitial/mild,2,0.05
+density/lung/lower lobe/left/round,2,0.05
+calcified granuloma/lung/upper lobe/right/small,2,0.05
+opacity/lung/interstitial/diffuse,2,0.05
+bone and bones/degenerative,2,0.05
+calcinosis/mild,2,0.05
+markings/lung/bilateral/interstitial,2,0.05
+"lung, hyperlucent/apex/bilateral",2,0.05
+"fractures, bone/clavicle/right/healed",2,0.05
+deformity/humerus/right,2,0.05
+nodule/lung/right/multiple,2,0.05
+calcinosis/lymph nodes/bilateral,2,0.05
+opacity/mediastinum/right,2,0.05
+density/thorax,2,0.05
+scoliosis/severe,2,0.05
+contrast media/abdomen,2,0.05
+opacity/retrocardiac/patchy,2,0.05
+diaphragmatic eventration/right/anterior,2,0.05
+"fractures, bone/clavicle/right",2,0.05
+nodule/lung/hilum/left,2,0.05
+pulmonary fibrosis/upper lobe/right,2,0.05
+opacity/lung/bilateral/interstitial/mild,2,0.05
+calcified granuloma/lung/right/multiple,2,0.05
+osteoporosis,2,0.05
+foreign bodies/abdomen,2,0.05
+scoliosis/lumbar vertebrae/mild,2,0.05
+opacity/multiple,2,0.05
+markings/lung/apex/bilateral,2,0.05
+"hernia, hiatal/prominent",2,0.05
+airspace disease/lung/bilateral,2,0.05
+granuloma/lung/base/right,2,0.05
+pulmonary atelectasis/base/left/focal,2,0.05
+kyphosis,2,0.05
+calcified granuloma/lung/multiple,2,0.05
+calcinosis/lung/middle lobe/right,2,0.05
+pulmonary edema/lower lobe/bilateral,2,0.05
+thickening/pleura/apex/left/mild,2,0.05
+calcified granuloma/lung/multiple/small,2,0.05
+thickening/pleura/apex/bilateral/round,2,0.05
+lung/hyperdistention/severe,2,0.05
+calcinosis/lung/base/left,2,0.05
+calcinosis/ribs,2,0.05
+deformity/ribs/left/multiple,2,0.05
+nodule/lung/lower lobe/left/multiple,2,0.05
+pulmonary atelectasis/lingula/mild,2,0.05
+shoulder/right/degenerative/severe,2,0.05
+density/lung/lower lobe/left/irregular,2,0.05
+infiltrate/lung/lower lobe/bilateral/interstitial/patchy,2,0.05
+shift/mediastinum/right,2,0.05
+calcified granuloma/lung/middle lobe/right/small,2,0.05
+pleural effusion/bilateral/moderate,2,0.05
+hydropneumothorax/right,2,0.05
+surgical instruments/neck,2,0.05
+calcified granuloma/lung/bilateral/scattered,2,0.05
+sutures/lung/upper lobe/left,2,0.05
+cicatrix/costophrenic angle/left,2,0.05
+"hernia, hiatal/retrocardiac/large",2,0.05
+nodule/lung/upper lobe/bilateral,2,0.05
+density/ribs/left/anterior,2,0.05
+calcinosis/mitral valve,2,0.05
+dislocations/thoracic vertebrae,2,0.05
+nodule/thorax/left,2,0.05
+pulmonary emphysema/chronic,2,0.05
+airspace disease/lung,2,0.05
+nodule/lung/apex/right/round,2,0.05
+density/lung/base/left/round,2,0.05
+lung/bilateral/interstitial/prominent,2,0.05
+opacity/lung/lower lobe/right/streaky,2,0.05
+cicatrix/pleura/left,2,0.05
+opacity/lung/apex/left/irregular,2,0.05
+medical device/thorax/left,2,0.05
+opacity/lung/base/right/streaky,2,0.05
+consolidation/lung/middle lobe/right,2,0.05
+cicatrix/lung/left,2,0.05
+"bone diseases, metabolic/diffuse",2,0.05
+consolidation/lung/lower lobe/bilateral,2,0.05
+opacity/lung/multiple/abnormal,2,0.05
+cicatrix/lung/lingula/mild,2,0.05
+granuloma/lung/apex/right,2,0.05
+deformity/lumbar vertebrae/anterior/mild,2,0.05
+deformity/ribs/bilateral/chronic,2,0.05
+opacity/lung/base/left/streaky/mild,2,0.05
+cicatrix/pleura/bilateral,2,0.05
+opacity/left/retrocardiac,2,0.05
+opacity/lung/lingula/streaky,2,0.05
+pulmonary edema/base/bilateral/interstitial,2,0.05
+costophrenic angle/sulcus/left/blunted,2,0.05
+pulmonary atelectasis/left/severe,2,0.05
+scoliosis/lumbar vertebrae/moderate,2,0.05
+scoliosis/thoracic vertebrae/moderate,2,0.05
+calcified granuloma/mediastinum/multiple,2,0.05
+opacity/lung/upper lobe/left/patchy,2,0.05
+calcinosis/lung/lower lobe/right,2,0.05
+deformity/thoracic vertebrae/multiple/mild,2,0.05
+granuloma/scattered,2,0.05
+"lung diseases, interstitial/chronic/mild",2,0.05
+nodule/lung/upper lobe/left/small,2,0.05
+bullous emphysema/lung/apex/bilateral,2,0.05
+medical device/left,2,0.05
+cavitation/lung/apex/right,2,0.05
+airspace disease/lung/right,2,0.05
+lumbar vertebrae/degenerative/severe,2,0.05
+pulmonary atelectasis/upper lobe/right/mild,2,0.05
+airspace disease/lung/middle lobe/right/focal,2,0.05
+airspace disease/lung/lingula/patchy,2,0.05
+"aorta, thoracic/tortuous/moderate",2,0.05
+blister/lung/upper lobe/bilateral/multiple,2,0.05
+"fractures, bone/ribs/right/multiple",2,0.05
+calcinosis/right/paratracheal,2,0.05
+shift/mediastinum/left,2,0.05
+markings/lung/bilateral/interstitial/diffuse,2,0.05
+calcified granuloma/lung/scattered/multiple,2,0.05
+nodule/lung/scattered/multiple,2,0.05
+opacity/lung/hilum/streaky,2,0.05
+pleural effusion/base/bilateral,2,0.05
+cavitation/lung/upper lobe/right,2,0.05
+cicatrix/lung/lower lobe/right,2,0.05
+cicatrix/lung/middle lobe/right/mild,2,0.05
+opacity/lung/base/right/mild,2,0.05
+density/right/paratracheal,2,0.05
+epicardial fat,2,0.05
+cicatrix/lung/apex/right/mild,2,0.05
+deformity/lung/hilum/right,2,0.05
+volume loss/thorax/right,2,0.05
+cervical vertebrae/degenerative,2,0.05
+diaphragmatic eventration,2,0.05
+medical device/thorax,2,0.05
+pneumothorax/apex/right,2,0.05
+airspace disease/lung/middle lobe/right/mild,2,0.05
+stents/abdomen,2,0.05
+deformity/ribs/left/chronic,2,0.05
+opacity/lung/lingula/round,2,0.05
+cicatrix/mild,2,0.05
+opacity/lung/lower lobe/left/patchy,2,0.05
+density/lung/hilum/right,2,0.05
+mediastinum/right/paratracheal/prominent,2,0.05
+pulmonary artery/prominent,2,0.05
+infiltrate/lung/middle lobe/right,2,0.05
+pulmonary atelectasis/base/bilateral/focal,2,0.05
+lung/hilum/left/prominent/mild,2,0.05
+opacity/retrocardiac/streaky,2,0.05
+granulomatous disease/mild,2,0.05
+foreign bodies/thorax/left/posterior,2,0.05
+calcified granuloma/paratracheal,2,0.05
+markings/lung/interstitial/diffuse,2,0.05
+kyphosis/thoracic vertebrae/mild,2,0.05
+pleural effusion,2,0.05
+thickening/pleura/apex/right,2,0.05
+density/thorax/right,2,0.05
+airspace disease/lung/base/right/focal,2,0.05
+scoliosis/lumbar vertebrae/right,2,0.05
+heart ventricles/left/enlarged,2,0.05
+pulmonary artery/bilateral/enlarged,2,0.05
+cicatrix/pleura/apex/left,2,0.05
+infiltrate/lung/base/right,2,0.05
+consolidation/lung/upper lobe/left,2,0.05
+scoliosis/thoracic vertebrae/right/moderate,2,0.05
+"fractures, bone/ribs/left",2,0.05
+deformity/ribs/bilateral/multiple,2,0.05
+airspace disease/lung/middle lobe/right/patchy,2,0.05
+opacity/lung/lower lobe/left/scattered/multiple,2,0.05
+pulmonary atelectasis/base/right/focal,2,0.05
+osteophyte/thoracic vertebrae/anterior/multiple/large,2,0.05
+infiltrate/lung/upper lobe/right,2,0.05
+opacity/lung/upper lobe/right/streaky,2,0.05
+calcified granuloma/lung/base/right/small,2,0.05
+osteophyte/spine/multiple,2,0.05
+lumbar vertebrae/degenerative/mild,2,0.05
+surgical instruments/mediastinum/left,2,0.05
+airspace disease/lung/base/right/patchy,2,0.05
+opacity/ribs/anterior,2,0.05
+infiltrate/lung,2,0.05
+opacity/lung/hilum/right/patchy,2,0.05
+pleural effusion/bilateral/large,2,0.05
+markings/lung/base/bronchovascular/mild,2,0.05
+opacity/lung/middle lobe/right/mild,2,0.05
+calcinosis,2,0.05
+implanted medical device/pulmonary artery,2,0.05
+epicardial fat/bilateral/prominent,2,0.05
+markings/lung/mild,2,0.05
+surgical instruments/abdomen/multiple,2,0.05
+lung/interstitial/prominent/mild,2,0.05
+opacity/round/multiple,1,0.03
+foreign bodies/breast/right,1,0.03
+nodule/lung/lower lobe/right/anterior,1,0.03
+density/ribs/right/anterior/round/multiple,1,0.03
+airspace disease/lung/base,1,0.03
+"catheters, indwelling/abdomen/right",1,0.03
+mediastinum/paratracheal/enlarged,1,0.03
+"trachea, carina/lymph nodes/enlarged",1,0.03
+cardiac shadow/enlarged/prominent,1,0.03
+diaphragm/posterior/flattened/mild,1,0.03
+calcinosis/aorta/lymph nodes,1,0.03
+calcinosis/pulmonary artery/lymph nodes,1,0.03
+airspace disease/lung/base/left/streaky,1,0.03
+cicatrix/lung/base/left/chronic/mild,1,0.03
+sclerosis/thoracic vertebrae/posterior/mild,1,0.03
+consolidation/lung/lower lobe/left/focal,1,0.03
+"catheters, indwelling/bilateral",1,0.03
+bronchitis/lower lobe/bilateral,1,0.03
+thickening/lung/lower lobe/bronchi/bilateral,1,0.03
+opacity/lung/interstitial/reticular/mild,1,0.03
+nipple shadow/ribs/bilateral/posterior,1,0.03
+density/ribs/bilateral/posterior/round,1,0.03
+"lung, hyperlucent/upper lobe/bilateral",1,0.03
+lucency/lung/upper lobe/bilateral,1,0.03
+emphysema/bilateral/chronic/severe,1,0.03
+lung/obscured,1,0.03
+deformity/sternum/anterior,1,0.03
+consolidation/lung/upper lobe/right,1,0.03
+sclerosis/clavicle/left,1,0.03
+emphysema/chronic,1,0.03
+nodule/lung/upper lobe/hilum/right,1,0.03
+opacity/lung/lower lobe/bilateral/interstitial,1,0.03
+markings/lung/base/right,1,0.03
+lucency/mediastinum/mild,1,0.03
+adipose tissue/mediastinum,1,0.03
+density/ribs/right/round/multiple,1,0.03
+pulmonary atelectasis/lingula/small,1,0.03
+calcinosis/lung/lower lobe/left/round,1,0.03
+granuloma/lung/lower lobe/left/round,1,0.03
+scoliosis/right,1,0.03
+infiltrate/lung/lower lobe/right/interstitial/patchy,1,0.03
+opacity/lung/upper lobe/patchy,1,0.03
+lucency/heart ventricles/left,1,0.03
+opacity/lung/apex/left/patchy,1,0.03
+airspace disease/lung/apex/left/patchy,1,0.03
+spondylosis/degenerative,1,0.03
+"fractures, bone/clavicle/right/mild",1,0.03
+cicatrix/lung/upper lobe/right/streaky/mild,1,0.03
+calcified granuloma/lung/base/right/large,1,0.03
+granuloma/lung/hilum/left/multiple,1,0.03
+pleural effusion/borderline,1,0.03
+"aorta, thoracic/prominent/mild",1,0.03
+calcinosis/lung/lower lobe/left/large,1,0.03
+calcinosis/lung/upper lobe/left/large,1,0.03
+pleural effusion/bilateral/posterior/mild,1,0.03
+calcified granuloma/lung/lower lobe/right/posterior/multiple,1,0.03
+calcified granuloma/lung/hilum/right/large,1,0.03
+calcified granuloma/mediastinum/large,1,0.03
+nodule/lung/bilateral/round/multiple/small,1,0.03
+density/lung/bilateral/round/multiple/small,1,0.03
+calcinosis/lung/bilateral/round/multiple/small,1,0.03
+airspace disease/lung/base/left/focal,1,0.03
+thickening/pleura/apex/right/round,1,0.03
+cicatrix/pleura/apex/right/round,1,0.03
+density/lung/interstitial/scattered,1,0.03
+cicatrix/lung/upper lobe/right/scattered,1,0.03
+deformity/humerus/right/chronic,1,0.03
+lung/hilum/interstitial/prominent,1,0.03
+infiltrate/lung/hilum/right,1,0.03
+subcutaneous emphysema/neck/severe,1,0.03
+airspace disease/lung/base/right/streaky/mild,1,0.03
+"catheters, indwelling/thoracic vertebrae",1,0.03
+subcutaneous emphysema/thorax/right/severe,1,0.03
+"fractures, bone/ribs/right/anterior/multiple",1,0.03
+deformity/pleura/apex/right,1,0.03
+opacity/lung/apex/right/focal,1,0.03
+opacity/thorax/right,1,0.03
+pulmonary edema/base/bilateral,1,0.03
+calcified granuloma/lung/bilateral/scattered/multiple,1,0.03
+opacity/lung/upper lobe/bilateral/round,1,0.03
+sulcus/right/posterior/obscured,1,0.03
+markings/lung/base/right/interstitial/chronic,1,0.03
+pneumonectomy/lung/left,1,0.03
+diaphragm/left/elevated/chronic,1,0.03
+lung/lingula/obscured,1,0.03
+density/lung/upper lobe/right,1,0.03
+"tube, inserted/right",1,0.03
+thorax/left/small,1,0.03
+calcified granuloma/lung/lower lobe/right/small,1,0.03
+density/lung/hilum/right/round,1,0.03
+infiltrate/lung/upper lobe/pulmonary alveoli/right/patchy,1,0.03
+opacity/lung/left/round,1,0.03
+nipple shadow/lung/left,1,0.03
+nodule/lung/base/left/reticular,1,0.03
+pulmonary atelectasis/mild,1,0.03
+infiltrate/lung/hilum/right/mild,1,0.03
+lucency/ribs/posterior,1,0.03
+foreign bodies/multiple/small,1,0.03
+pulmonary atelectasis/upper lobe/left/mild,1,0.03
+cicatrix/lung/upper lobe/left/mild,1,0.03
+cicatrix/lung/lower lobe/left/streaky,1,0.03
+calcinosis/lung/right/posterior,1,0.03
+funnel chest,1,0.03
+pulmonary fibrosis/chronic,1,0.03
+calcified granuloma/lung/hilum/right/multiple/large,1,0.03
+cicatrix/lung/apex/right/round,1,0.03
+calcified granuloma/lung/lower lobe/right/large,1,0.03
+calcified granuloma/lung/lower lobe/right/multiple,1,0.03
+cicatrix/lung/lingula/small,1,0.03
+granuloma/lung/upper lobe/right/multiple,1,0.03
+opacity/lung/hilum/left/interstitial,1,0.03
+opacity/lung/hilum/pulmonary alveoli/left,1,0.03
+opacity/lung/bilateral/scattered/round/multiple,1,0.03
+opacity/lung/base/bilateral/interstitial/mild,1,0.03
+markings/lung/base/bilateral/interstitial/prominent/mild,1,0.03
+calcinosis/lung/hilum/lymph nodes/left/small,1,0.03
+ribs/prominent,1,0.03
+osteophyte/thoracic vertebrae/degenerative/multiple/severe,1,0.03
+opacity/lung/right/round,1,0.03
+opacity/lung/interstitial/diffuse/patchy/mild,1,0.03
+sclerosis/lumbar vertebrae,1,0.03
+pulmonary fibrosis/base/left,1,0.03
+opacity/lung/lower lobe/right/posterior/round,1,0.03
+granuloma/thoracic vertebrae,1,0.03
+deformity/thoracic vertebrae/moderate,1,0.03
+breast implants,1,0.03
+"hernia, diaphragmatic/small",1,0.03
+density/lung/hilum/left,1,0.03
+lung/interstitial/abnormal,1,0.03
+nodule/lung/base,1,0.03
+granuloma/right,1,0.03
+calcinosis/lung/lower lobe/left/irregular,1,0.03
+density/thorax/base/left,1,0.03
+calcinosis/lung/middle lobe/right/round,1,0.03
+costophrenic angle/left/obscured,1,0.03
+density/lung/right/round,1,0.03
+opacity/lung/bilateral/round/multiple,1,0.03
+costophrenic angle/posterior/blunted/mild,1,0.03
+opacity/lung/lingula/focal,1,0.03
+calcinosis/scattered/multiple/small,1,0.03
+nodule/scattered/multiple/small,1,0.03
+calcified granuloma/lung/hilum,1,0.03
+osteophyte/thoracic vertebrae/multiple/mild,1,0.03
+scoliosis/thoracic vertebrae/left/moderate,1,0.03
+hypovolemia/lung/apex,1,0.03
+nodule/thorax/multiple/small,1,0.03
+diaphragm/bilateral/flattened/mild,1,0.03
+lucency/lung/upper lobe/right/round/large,1,0.03
+nodule/lung/apex/bilateral/round,1,0.03
+cicatrix/lung/apex/bilateral/round,1,0.03
+sclerosis/thoracic vertebrae/mild,1,0.03
+opacity/lung/bilateral,1,0.03
+lung/hilum/lymph nodes/left/enlarged,1,0.03
+granuloma/thorax/left,1,0.03
+opacity/lung/hilum/interstitial,1,0.03
+opacity/lung/base/left/retrocardiac,1,0.03
+"catheters, indwelling/thorax",1,0.03
+pleura/right/blunted,1,0.03
+opacity/lung/upper lobe/right/anterior,1,0.03
+thickening/pleura/mild,1,0.03
+opacity/lung/diffuse/patchy,1,0.03
+nodule/lung/lingula/prominent,1,0.03
+surgical instruments/abdomen/left,1,0.03
+cicatrix/lung/upper lobe/left/chronic,1,0.03
+thickening/pleura/upper lobe/left,1,0.03
+opacity/lung/upper lobe/left/irregular,1,0.03
+calcinosis/lung/bilateral,1,0.03
+abdomen/enlarged/severe,1,0.03
+granuloma/lung/hilum/left,1,0.03
+granuloma/lung/base/left,1,0.03
+calcinosis/lung/hilum/left/multiple,1,0.03
+density/right/paratracheal/multiple,1,0.03
+opacity/mediastinum/posterior/round,1,0.03
+calcinosis/right/paratracheal/multiple,1,0.03
+density/lung/hilum/left/multiple,1,0.03
+opacity/lung/base/interstitial/reticular,1,0.03
+pulmonary fibrosis/apex/bilateral,1,0.03
+opacity/lung/base/patchy,1,0.03
+airspace disease/lung/base/patchy,1,0.03
+lung/hilum/lymph nodes/right/enlarged,1,0.03
+heart atria/left/enlarged,1,0.03
+density/lung/right/round/multiple,1,0.03
+calcinosis/lung/right/round,1,0.03
+markings/lung/middle lobe/bilateral/interstitial/prominent,1,0.03
+markings/lung/base/bilateral/interstitial/prominent,1,0.03
+opacity/lung/upper lobe/left/focal,1,0.03
+opacity/ribs/left,1,0.03
+density/mediastinum/prominent,1,0.03
+humerus/bilateral/degenerative,1,0.03
+pulmonary fibrosis/apex/left/chronic,1,0.03
+deformity/lung/apex/hilum,1,0.03
+opacity/lung/base/bilateral/interstitial/diffuse/mild,1,0.03
+pulmonary congestion/prominent,1,0.03
+costophrenic angle/right/posterior/blunted/mild,1,0.03
+density/cardiophrenic angle/left,1,0.03
+subcutaneous emphysema/thorax/left,1,0.03
+subcutaneous emphysema/neck/bilateral,1,0.03
+subcutaneous emphysema/abdomen/right,1,0.03
+nodule/thorax/scattered/multiple/small,1,0.03
+calcified granuloma/thorax/scattered/multiple/small,1,0.03
+dislocations/shoulder/left/chronic,1,0.03
+opacity/multiple/chronic,1,0.03
+infiltrate/lung/hilum/mild,1,0.03
+thickening/pleura/apex/bilateral/chronic,1,0.03
+opacity/lung/base/mild,1,0.03
+markings/lung/upper lobe/right/interstitial/prominent,1,0.03
+opacity/retrocardiac/round,1,0.03
+cicatrix/pleura,1,0.03
+spinal fusion,1,0.03
+contrast media/abdomen/left,1,0.03
+calcinosis/lung/hilum/bilateral/multiple/small,1,0.03
+nodule/lung/hilum/bilateral/multiple/small,1,0.03
+pulmonary atelectasis/costophrenic angle/right/focal,1,0.03
+opacity/costophrenic angle/right/multiple,1,0.03
+calcified granuloma/costophrenic angle/right,1,0.03
+lucency/thorax/left,1,0.03
+pneumothorax/left/large,1,0.03
+shoulder/left/degenerative,1,0.03
+diaphragm/right/posterior/elevated,1,0.03
+costophrenic angle/right/obscured,1,0.03
+opacity/lung/base/right/small,1,0.03
+opacity/lung/base/interstitial/patchy,1,0.03
+markings/lung/base/interstitial,1,0.03
+airspace disease/lung/lower lobe/right/patchy/mild,1,0.03
+granuloma/lung/bilateral/scattered/multiple,1,0.03
+density/paratracheal,1,0.03
+opacity/lung/middle lobe/bilateral/streaky/mild,1,0.03
+opacity/lung/lingula/posterior,1,0.03
+opacity/lung/base/right/reticular/multiple,1,0.03
+cicatrix/breast/right,1,0.03
+deformity/breast/right,1,0.03
+thoracic vertebrae/degenerative/chronic/mild,1,0.03
+deformity/abdomen,1,0.03
+opacity/lung/bilateral/interstitial/diffuse/mild,1,0.03
+calcinosis/thorax/scattered/multiple,1,0.03
+"fractures, bone/ribs/left/posterior/healed",1,0.03
+markings/lung,1,0.03
+adipose tissue/pleura/left,1,0.03
+pulmonary artery/hilum/prominent,1,0.03
+pulmonary fibrosis/base,1,0.03
+"lung, hyperlucent/apex/right",1,0.03
+granulomatous disease/thorax/right/healed,1,0.03
+"fractures, bone/clavicle/left",1,0.03
+surgical instruments/thorax/right,1,0.03
+deformity/mediastinum/severe,1,0.03
+volume loss/thorax/left/mild,1,0.03
+deformity/thorax/left,1,0.03
+bronchiectasis/middle lobe/right,1,0.03
+opacity/lung/lower lobe/bilateral/prominent,1,0.03
+opacity/lung/middle lobe/right/reticular,1,0.03
+cicatrix/lung/apex/right/streaky,1,0.03
+opacity/lung/base/bilateral/scattered,1,0.03
+opacity/lung/hilum/streaky/mild,1,0.03
+deformity/mediastinum/left/posterior/focal,1,0.03
+"fractures, bone/lumbar vertebrae/severe",1,0.03
+deformity/thoracic vertebrae/anterior/moderate,1,0.03
+shoulder/bilateral/degenerative/severe,1,0.03
+calcinosis/abdomen/right,1,0.03
+airspace disease/lung/base/left/patchy,1,0.03
+spinal fusion/cervical vertebrae/posterior/severe,1,0.03
+pleural effusion/hilum/right,1,0.03
+markings/prominent,1,0.03
+opacity/pleura/right,1,0.03
+opacity/lung/hilum/right/round,1,0.03
+pneumonia/base/bilateral,1,0.03
+density/lung/lower lobe/left/round/multiple,1,0.03
+heart atria/right/prominent,1,0.03
+pulmonary atelectasis/hilum/right,1,0.03
+mediastinum/right/enlarged/mild,1,0.03
+density/sternum,1,0.03
+calcinosis/lung/upper lobe/right/small,1,0.03
+deformity/shoulder/left,1,0.03
+deformity/thoracic vertebrae/scattered/multiple,1,0.03
+costophrenic angle/sulcus/bilateral/posterior/obscured,1,0.03
+foreign bodies/spine,1,0.03
+airspace disease/lung/upper lobe/left,1,0.03
+mass/lung/upper lobe/right/anterior,1,0.03
+calcinosis/pleura/multiple,1,0.03
+lucency/lung/upper lobe/right/round/multiple/small,1,0.03
+opacity/lung/upper lobe/right/round/multiple/small,1,0.03
+opacity/thorax/mild,1,0.03
+airspace disease/lung/base/bilateral/patchy,1,0.03
+shoulder/bilateral/degenerative/mild,1,0.03
+pulmonary atelectasis/bilateral/scattered,1,0.03
+opacity/lung/base/bilateral/prominent,1,0.03
+nodule/lung/bilateral/diffuse/multiple/small,1,0.03
+pulmonary atelectasis/base/posterior,1,0.03
+opacity/lung/base/posterior,1,0.03
+opacity/scattered/round/multiple,1,0.03
+calcified granuloma/scattered/round/multiple,1,0.03
+pulmonary emphysema/base/bilateral,1,0.03
+infiltrate/lung/bilateral,1,0.03
+cicatrix/lung/lower lobe/left/mild,1,0.03
+pulmonary atelectasis/lower lobe/left/mild,1,0.03
+mass/lung/middle lobe/right,1,0.03
+deformity/ribs/left/anterior/multiple,1,0.03
+opacity/pleura/upper lobe/left/irregular,1,0.03
+calcinosis/blood vessels/severe,1,0.03
+granuloma/lung/hilum/right/scattered/multiple,1,0.03
+costophrenic angle/left/blunted/chronic,1,0.03
+lymph nodes/bilateral/enlarged,1,0.03
+costophrenic angle/sulcus/bilateral/blunted,1,0.03
+sutures/lung/apex/right,1,0.03
+opacity/thorax/posterior,1,0.03
+markings/lung/bilateral/prominent,1,0.03
+opacity/lung/middle lobe/right/focal,1,0.03
+markings/lung/hilum,1,0.03
+opacity/lung/upper lobe/left/streaky/mild,1,0.03
+opacity/lung/right/streaky/mild,1,0.03
+kyphosis/thorax/severe,1,0.03
+opacity/thorax/multiple/small,1,0.03
+cicatrix/lung/base/bilateral/chronic,1,0.03
+"fractures, bone/thoracic vertebrae/multiple",1,0.03
+pleura/base/bilateral/abnormal/chronic,1,0.03
+pneumothorax/left/moderate,1,0.03
+calcinosis/bilateral/diffuse,1,0.03
+airspace disease/lung/base/right/acute,1,0.03
+osteophyte/thoracic vertebrae/scattered,1,0.03
+pulmonary edema/middle lobe/bilateral,1,0.03
+"catheters, indwelling/thorax/right/anterior",1,0.03
+opacity/lung/lower lobe/right/mild,1,0.03
+pneumonia/lower lobe/right/mild,1,0.03
+cicatrix/lung/base/bilateral/patchy/streaky,1,0.03
+pulmonary atelectasis/base/bilateral/patchy/streaky,1,0.03
+costophrenic angle/bilateral/posterior/blunted,1,0.03
+cicatrix/pleura/base/bilateral/chronic,1,0.03
+cicatrix/ribs/left,1,0.03
+pulmonary edema/base/interstitial,1,0.03
+dislocations/lumbar vertebrae,1,0.03
+density/lung/base/right/mild,1,0.03
+opacity/posterior,1,0.03
+opacity/lung/upper lobe/left/focal/small,1,0.03
+pericardial effusion/mild,1,0.03
+cicatrix/lung/hilum/left,1,0.03
+calcinosis/bilateral/scattered,1,0.03
+sclerosis,1,0.03
+heart/right/obscured/mild,1,0.03
+density/breast,1,0.03
+kyphosis/lumbar vertebrae,1,0.03
+opacity/lung/lower lobe/left/posterior,1,0.03
+"fractures, bone/ribs/multiple/healed",1,0.03
+infiltrate/lung/lower lobe/right/streaky,1,0.03
+opacity/mediastinum,1,0.03
+mediastinum/lymph nodes/bilateral/enlarged,1,0.03
+pulmonary atelectasis/base/right/scattered/mild,1,0.03
+aorta/enlarged/tortuous,1,0.03
+sclerosis/humerus/right,1,0.03
+lucency/humerus/right,1,0.03
+cysts/humerus/right/large,1,0.03
+pleural effusion/costophrenic angle/left,1,0.03
+implanted medical device/cervical vertebrae,1,0.03
+opacity/lung/upper lobe/right/patchy,1,0.03
+opacity/lung/bilateral/mild,1,0.03
+calcified granuloma/lung/hilum/bilateral/multiple,1,0.03
+arthritis/humerus/left,1,0.03
+implanted medical device/shoulder/right,1,0.03
+costophrenic angle/lower lobe/bilateral/blunted,1,0.03
+tuberculosis/lung/healed,1,0.03
+lymph nodes/right/paratracheal/enlarged,1,0.03
+opacity/right/paratracheal/prominent,1,0.03
+opacity/lung/middle lobe/bilateral/interstitial/multiple,1,0.03
+cysts/lung/upper lobe/left,1,0.03
+opacity/lung/base/bilateral/interstitial/multiple,1,0.03
+costophrenic angle/sulcus/right/blunted,1,0.03
+deformity/clavicle/right/chronic,1,0.03
+opacity/lung/retrocardiac/focal/small,1,0.03
+opacity/lung/middle lobe/bilateral/interstitial/round/small/mild,1,0.03
+surgical instruments/breast/right,1,0.03
+opacity/lung/hilum/right/small,1,0.03
+calcified granuloma/lung/lingula/posterior,1,0.03
+pulmonary atelectasis/base/bilateral/streaky/mild,1,0.03
+lumbar vertebrae/degenerative,1,0.03
+density/costophrenic angle/anterior/round,1,0.03
+sulcus/bilateral/posterior/blunted/mild,1,0.03
+opacity/lung/base/pulmonary alveoli/bilateral,1,0.03
+opacity/lung/middle lobe/pulmonary alveoli/bilateral,1,0.03
+nodule/lung/lower lobe/left/irregular,1,0.03
+density/ribs/left/posterior/irregular,1,0.03
+markings/lung/interstitial/irregular/chronic,1,0.03
+density/heart/small,1,0.03
+osteophyte/thoracic vertebrae/right/prominent/multiple,1,0.03
+foreign bodies/posterior,1,0.03
+infiltrate/lung/upper lobe/left,1,0.03
+opacity/lung/lower lobe/left/patchy/small,1,0.03
+airspace disease/lung/bilateral/scattered/patchy/multiple/mild,1,0.03
+cicatrix/lung/lingula/focal,1,0.03
+"lung, hyperlucent/bilateral",1,0.03
+opacity/lung/hilum/left/streaky,1,0.03
+consolidation/lung/lower lobe/right/posterior/focal,1,0.03
+markings/lung/bilateral/prominent/chronic,1,0.03
+lung/left/hypoinflation,1,0.03
+pulmonary congestion/right,1,0.03
+markings/lung/right/bronchovascular,1,0.03
+foreign bodies/thorax/right,1,0.03
+"tube, inserted/left",1,0.03
+colonic interposition/mediastinum,1,0.03
+foreign bodies/thorax/left/small,1,0.03
+markings/lung/prominent/chronic,1,0.03
+diaphragmatic eventration/right/mild,1,0.03
+atherosclerosis/aorta/severe,1,0.03
+density/ribs/right/focal,1,0.03
+density/clavicle/right/focal,1,0.03
+density/left/retrocardiac/streaky,1,0.03
+calcinosis/lung/hilum/lymph nodes/bilateral/multiple/large,1,0.03
+opacity/lung/base/right/round/multiple/small,1,0.03
+opacity/costophrenic angle/sulcus/right/round/multiple/small,1,0.03
+calcified granuloma/lung/hilum/bilateral/multiple/large,1,0.03
+ribs/bilateral/degenerative,1,0.03
+"tube, inserted/thorax/right",1,0.03
+deformity/ribs/right/posterior/multiple,1,0.03
+opacity/costophrenic angle/right/round,1,0.03
+cysts/lung/upper lobe/right,1,0.03
+opacity/lung/interstitial/round/prominent,1,0.03
+pneumoperitoneum/small,1,0.03
+sclerosis/humerus/bilateral,1,0.03
+cicatrix/lung/middle lobe/right/chronic,1,0.03
+pulmonary atelectasis/middle lobe/right/chronic,1,0.03
+foreign bodies/lung/lower lobe/left,1,0.03
+foreign bodies/lung/upper lobe/left,1,0.03
+foreign bodies/thoracic vertebrae,1,0.03
+markings/bilateral/bronchovascular/mild,1,0.03
+spinal fusion/posterior,1,0.03
+arthritis/cervical vertebrae/degenerative,1,0.03
+lucency/lung/middle lobe/right/round,1,0.03
+opacity/lung/hilum/mild,1,0.03
+implanted medical device/shoulder/left,1,0.03
+pneumonectomy/lung/lower lobe/right,1,0.03
+osteophyte/thoracic vertebrae/prominent/multiple,1,0.03
+opacity/lung/upper lobe/right/posterior/patchy/mild,1,0.03
+calcinosis/abdomen,1,0.03
+cholelithiasis,1,0.03
+sclerosis/spine,1,0.03
+nodule,1,0.03
+density/lung/lingula/round,1,0.03
+ribs/right/anterior/prominent,1,0.03
+lung/base/bilateral/prominent/mild,1,0.03
+markings/lung/bilateral/diffuse/reticular/round,1,0.03
+opacity/lung/base/bilateral/scattered/focal/patchy/multiple,1,0.03
+lung/base/bilateral/hypoinflation/mild,1,0.03
+thickening/pleura/middle lobe/right/small,1,0.03
+pleural effusion/middle lobe/right/small,1,0.03
+opacity/lung/middle lobe/bilateral,1,0.03
+tuberculosis,1,0.03
+calcified granuloma/lung/upper lobe/right/multiple,1,0.03
+calcified granuloma/lung/lower lobe/right/posterior,1,0.03
+deformity/lumbar vertebrae/mild,1,0.03
+pneumothorax/right/moderate,1,0.03
+foreign bodies/thoracic vertebrae/round,1,0.03
+subcutaneous  emphysema/right,1,0.03
+foreign bodies/lung/lower lobe/right,1,0.03
+hemopneumothorax/right/moderate,1,0.03
+markings/lung/lower lobe/interstitial/prominent,1,0.03
+foreign bodies/lumbar vertebrae,1,0.03
+opacity/round,1,0.03
+opacity/lung/upper lobe/right/patchy/streaky,1,0.03
+pulmonary atelectasis/left/patchy,1,0.03
+osteophyte/thoracic vertebrae/mild,1,0.03
+pneumonia/upper lobe/left/round,1,0.03
+density/lung/upper lobe/left/round,1,0.03
+lucency/lung/base/right/irregular,1,0.03
+opacity/lung/base/right/irregular,1,0.03
+implanted medical device/heart/right,1,0.03
+lucency/lung,1,0.03
+deformity/thorax/chronic,1,0.03
+stents/coronary vessels/left,1,0.03
+lucency/ribs/right/posterior,1,0.03
+opacity/adipose tissue/posterior/round/small,1,0.03
+foreign bodies/adipose tissue/posterior/round/small,1,0.03
+density/adipose tissue/posterior/round/small,1,0.03
+airspace disease/lung/base/left/severe,1,0.03
+surgical instruments/shoulder/right,1,0.03
+surgical instruments/thorax/bilateral,1,0.03
+surgical instruments/cervical vertebrae,1,0.03
+airspace disease/lung/lower lobe/right/mild,1,0.03
+airspace disease/lung/upper lobe/right/patchy,1,0.03
+mass/lung/base/left,1,0.03
+nodule/lung/hilum/right/prominent,1,0.03
+opacity/lung/lingula/patchy/mild,1,0.03
+sulcus/bilateral/blunted/mild,1,0.03
+calcinosis/abdomen/left/large,1,0.03
+airspace disease/lung/lingula/patchy/mild,1,0.03
+cicatrix/lung/lower lobe/right/small,1,0.03
+cicatrix/lung/middle lobe/right/small,1,0.03
+calcinosis/mediastinum/lymph nodes/left,1,0.03
+airspace disease/lung/costophrenic angle/left/mild,1,0.03
+pleural effusion/costophrenic angle/left/mild,1,0.03
+lucency/clavicle/left/round/small,1,0.03
+mass/lung/upper lobe/right/posterior,1,0.03
+lucency/retrocardiac,1,0.03
+"lung, hyperlucent/bilateral/mild",1,0.03
+markings/bronchovascular/left,1,0.03
+diaphragmatic eventration/left/posterior/focal,1,0.03
+volume loss/thorax/left,1,0.03
+opacity/heart/left,1,0.03
+shift/heart/left,1,0.03
+opacity/lung/base/right/large,1,0.03
+lung/hilum/right/prominent,1,0.03
+mass/lung/base/right/large,1,0.03
+lucency/clavicle/left,1,0.03
+pulmonary fibrosis/bilateral/interstitial,1,0.03
+opacity/lung/base/right/streaky/multiple,1,0.03
+"hernia, diaphragmatic",1,0.03
+lung/base/bilateral/obscured,1,0.03
+aorta/enlarged/tortuous/mild,1,0.03
+volume loss/lung/upper lobe/right,1,0.03
+pneumonia/right/focal/multiple,1,0.03
+lucency/diaphragm/right,1,0.03
+pneumonia/base/left,1,0.03
+airspace disease/lung/right/diffuse,1,0.03
+density/thorax/scattered/round/multiple,1,0.03
+calcinosis/thorax/scattered/round/multiple,1,0.03
+mass/right/paratracheal,1,0.03
+opacity/right/paratracheal,1,0.03
+density/bilateral/round/small,1,0.03
+costophrenic angle/sulcus/left/posterior/blunted,1,0.03
+infiltrate/lung/base/right/patchy/mild,1,0.03
+nodule/lung/lower lobe/right/multiple/small,1,0.03
+calcinosis/lung/lower lobe/right/multiple/small,1,0.03
+pulmonary artery/bilateral/prominent,1,0.03
+opacity/costophrenic angle/mild,1,0.03
+infiltrate/lung/base/left/patchy,1,0.03
+opacity/supracardiac,1,0.03
+pulmonary artery/left/enlarged,1,0.03
+sulcus/posterior/obscured,1,0.03
+mediastinum/right/paratracheal/prominent/mild,1,0.03
+infiltrate/lung/upper lobe/bilateral,1,0.03
+opacity/lung/apex/right/mild,1,0.03
+spine/degenerative/diffuse/mild,1,0.03
+surgical instruments/lung/right,1,0.03
+cicatrix/left,1,0.03
+nodule/right/retrocardiac,1,0.03
+calcinosis/right/retrocardiac,1,0.03
+cavitation/lung/bilateral/multiple,1,0.03
+mass/lung/bilateral/multiple,1,0.03
+lung/hilum/bilateral/prominent/mild,1,0.03
+opacity/left,1,0.03
+pulmonary atelectasis/chronic,1,0.03
+arthritis/cervical vertebrae/multiple,1,0.03
+deformity/lumbar vertebrae/anterior/multiple/acute/mild,1,0.03
+spinal fusion/thoracic vertebrae/anterior,1,0.03
+pulmonary atelectasis/base/bilateral/focal/mild,1,0.03
+density/lung/hilum/left/round,1,0.03
+"atherosclerosis/aorta, thoracic/mild",1,0.03
+infiltrate/lung/lingula,1,0.03
+bronchiectasis/bilateral/severe,1,0.03
+cicatrix/lung/bilateral/severe,1,0.03
+cysts/lung/bilateral/severe,1,0.03
+lymph nodes/left/enlarged,1,0.03
+arthritis/shoulder/bilateral/mild,1,0.03
+cicatrix/right/chronic,1,0.03
+opacity/right,1,0.03
+cavitation/lung/upper lobe/left,1,0.03
+blister/lung/apex/bilateral,1,0.03
+pulmonary edema/lower lobe/bilateral/interstitial,1,0.03
+osteophyte/thoracic vertebrae/degenerative/multiple/mild,1,0.03
+implanted medical device/thoracic vertebrae,1,0.03
+mass/lung/middle lobe/right/round,1,0.03
+density/right/paratracheal/prominent/mild,1,0.03
+nodule/lung/left,1,0.03
+consolidation/lung/upper lobe/bilateral,1,0.03
+deformity/trachea/right,1,0.03
+mass/mediastinum/right,1,0.03
+"fractures, bone/ribs/left/posterior/multiple",1,0.03
+pulmonary artery/enlarged/severe,1,0.03
+opacity/lung/lower lobe/interstitial/diffuse/prominent,1,0.03
+opacity/lung/hilum/interstitial/diffuse/prominent,1,0.03
+airspace disease/lung/hilum/right,1,0.03
+density/lung/lower lobe/left/retrocardiac,1,0.03
+consolidation/lung/lower lobe/left/retrocardiac,1,0.03
+airspace disease/lung/lingula,1,0.03
+opacity/lung/upper lobe/left/scattered,1,0.03
+scoliosis/thoracic vertebrae/right/severe,1,0.03
+lung/hypoinflation/chronic,1,0.03
+heart atria/right/enlarged,1,0.03
+opacity/lung/base/left/scattered,1,0.03
+mediastinum/blood vessels/prominent,1,0.03
+density/thorax/multiple,1,0.03
+opacity/thorax,1,0.03
+diaphragm/bilateral/obscured,1,0.03
+calcinosis/breast implants,1,0.03
+heart/small,1,0.03
+opacity/lung/upper lobe/bilateral/reticular/round/multiple/chronic,1,0.03
+deformity/lung/hilum,1,0.03
+pleura/blunted/mild,1,0.03
+arthritis/spine/mild,1,0.03
+density/mitral valve,1,0.03
+opacity/lung/base/bilateral/patchy/mild,1,0.03
+contrast media/esophagus,1,0.03
+mass/lung/hilum/right,1,0.03
+"aorta, thoracic/enlarged",1,0.03
+lucency/thorax/scattered/multiple,1,0.03
+atherosclerosis/mild,1,0.03
+"fractures, bone/ribs/left/posterior/multiple/healed",1,0.03
+pericardial effusion/large,1,0.03
+deformity/lung/apex/right/irregular,1,0.03
+implanted medical device/abdomen/right,1,0.03
+nodule/lung/left/multiple,1,0.03
+density/lung/left/multiple,1,0.03
+density/lung/base/right/round,1,0.03
+thickening/right/paratracheal,1,0.03
+nodule/lung/lingula/small,1,0.03
+diaphragmatic eventration/left/mild,1,0.03
+markings/lung/upper lobe/right,1,0.03
+opacity/thorax/scattered,1,0.03
+markings/lung/lower lobe/right,1,0.03
+lung/blood vessels/blunted,1,0.03
+opacity/lung/bilateral/interstitial/diffuse/reticular/round/severe,1,0.03
+airspace disease/lung/base/bilateral/streaky/mild,1,0.03
+airspace disease/lung/base/bilateral/patchy/mild,1,0.03
+heart failure/moderate,1,0.03
+calcinosis/mediastinum/lymph nodes/right/large/chronic,1,0.03
+pulmonary edema/bilateral/interstitial/moderate,1,0.03
+"tube, inserted/large",1,0.03
+abdomen/enlarged/mild,1,0.03
+markings/lung/base/bilateral,1,0.03
+"hyperostosis, diffuse idiopathic skeletal",1,0.03
+calcified granuloma/lung/apex/right/large,1,0.03
+opacity/lung/apex/bilateral/patchy/mild,1,0.03
+pleural effusion/base/right,1,0.03
+pulmonary fibrosis/upper lobe/left,1,0.03
+infiltrate/lung/lower lobe/left/patchy,1,0.03
+pulmonary atelectasis/bilateral/patchy,1,0.03
+aorta/obscured,1,0.03
+pulmonary atelectasis/right/mild,1,0.03
+markings/right/paratracheal/prominent,1,0.03
+surgical instruments/bilateral,1,0.03
+cicatrix/pleura/base/bilateral,1,0.03
+calcified granuloma/lung/middle lobe/left,1,0.03
+opacity/lung/lower lobe/left/streaky,1,0.03
+calcified granuloma/lung/apex/right/small,1,0.03
+mass/breast/large,1,0.03
+mass/thorax/right,1,0.03
+"calcinosis/aorta, thoracic/severe",1,0.03
+calcified granuloma/lung/base/multiple,1,0.03
+"fractures, bone/ribs/left/multiple",1,0.03
+calcinosis/pleura/base/right,1,0.03
+pulmonary atelectasis/middle lobe,1,0.03
+infiltrate/lung/middle lobe,1,0.03
+calcified granuloma/lung/lingula/small,1,0.03
+density/lung/base/left/multiple/mild,1,0.03
+"lung diseases, interstitial/base/bilateral/patchy",1,0.03
+opacity/thoracic vertebrae,1,0.03
+expansile bone lesions/ribs/right,1,0.03
+foreign bodies/neck/right,1,0.03
+thickening/lung/interstitial,1,0.03
+foreign bodies/costophrenic angle/left,1,0.03
+pneumothorax/right/large,1,0.03
+pulmonary atelectasis/lower lobe/right/severe,1,0.03
+opacity/lung/lower lobe/right/severe,1,0.03
+markings/sulcus/left,1,0.03
+opacity/sulcus/posterior/mild,1,0.03
+granuloma/lung,1,0.03
+opacity/ribs/right/posterior/round,1,0.03
+airspace disease/lung/retrocardiac/mild,1,0.03
+granuloma/ribs/right/posterior,1,0.03
+pulmonary atelectasis/lower lobe/left/focal,1,0.03
+infiltrate/lung/lower lobe/left/patchy/streaky,1,0.03
+density/heart,1,0.03
+calcinosis/lymph nodes/bilateral/multiple,1,0.03
+granuloma/left/small,1,0.03
+nodule/lung/upper lobe/left/focal,1,0.03
+bronchiolitis,1,0.03
+kyphosis/lumbar vertebrae/mild,1,0.03
+density/costophrenic angle/sulcus/right,1,0.03
+calcinosis/ribs/right/anterior/prominent,1,0.03
+implanted medical device/humerus/left,1,0.03
+consolidation/lung,1,0.03
+calcinosis/abdomen/left,1,0.03
+cicatrix/pleura/apex/bilateral/mild,1,0.03
+opacity/pulmonary alveoli/bilateral/diffuse,1,0.03
+calcinosis/multiple,1,0.03
+nodule/multiple,1,0.03
+density/retrocardiac/small,1,0.03
+airspace disease/lung/mild,1,0.03
+thickening/bronchi,1,0.03
+opacity/lung/streaky,1,0.03
+lucency/round,1,0.03
+markings/lung/lower lobe/hilum/right/bronchovascular,1,0.03
+consolidation/lung/hilum/diffuse,1,0.03
+pulmonary edema/pulmonary alveoli,1,0.03
+calcinosis/lung/apex/right,1,0.03
+consolidation/pulmonary alveoli,1,0.03
+emphysema/severe,1,0.03
+cicatrix/lung/focal/multiple,1,0.03
+spine/degenerative/chronic/mild,1,0.03
+lung/base/right/hypoinflation/mild,1,0.03
+calcinosis/abdomen/right/round,1,0.03
+"aorta, thoracic/prominent",1,0.03
+pleural effusion/right/focal/multiple,1,0.03
+pulmonary atelectasis/apex/right,1,0.03
+lucency/clavicle/right,1,0.03
+pulmonary atelectasis/base/right/scattered,1,0.03
+cicatrix/lung/lower lobe/bilateral/mild,1,0.03
+density/costophrenic angle/left,1,0.03
+osteophyte/thoracic vertebrae/degenerative/multiple,1,0.03
+opacity/lung/lower lobe/left/large,1,0.03
+cardiac shadow/obscured/severe,1,0.03
+pulmonary atelectasis/base/left/streaky/mild,1,0.03
+deformity/breast,1,0.03
+foreign bodies/shoulder/right,1,0.03
+pulmonary edema/bilateral/interstitial/mild,1,0.03
+lung/bilateral/hyperdistention/mild,1,0.03
+airspace disease/lung/base/pulmonary alveoli/right,1,0.03
+costophrenic angle/right/posterior/blunted,1,0.03
+pulmonary atelectasis/lower lobe/bilateral/focal/round,1,0.03
+markings/lung/base/right/bronchovascular,1,0.03
+markings/lung/bilateral/interstitial/prominent,1,0.03
+aorta/tortuous/prominent,1,0.03
+opacity/lung/middle lobe/right/severe,1,0.03
+osteophyte/cervical vertebrae/multiple/large,1,0.03
+cicatrix/lung/lower lobe/left/patchy,1,0.03
+cicatrix/lung/middle lobe/right/patchy,1,0.03
+markings/lung/hilum/bilateral/prominent/mild,1,0.03
+opacity/pleural sinus/bilateral,1,0.03
+"calcinosis/aorta, thoracic/mild",1,0.03
+deformity/clavicle/left/chronic,1,0.03
+"catheters, indwelling/thorax/right",1,0.03
+calcinosis/abdomen/multiple,1,0.03
+calcified granuloma/lung/hilum/multiple,1,0.03
+opacity/mediastinum/base,1,0.03
+consolidation/lung/base/right/mild,1,0.03
+diaphragm/left/flattened,1,0.03
+thickening/pleura/bilateral/mild,1,0.03
+lung/hilum/lymph nodes/bilateral,1,0.03
+opacity/lung/bilateral/interstitial/prominent/chronic,1,0.03
+deformity/lung/base/left,1,0.03
+opacity/lung/apex/right/patchy,1,0.03
+markings/lung/base/prominent/mild,1,0.03
+lucency/lung/apex/right/focal/round,1,0.03
+cicatrix/costophrenic angle,1,0.03
+osteophyte/spine,1,0.03
+density/thorax/round,1,0.03
+pulmonary congestion/hilum/bilateral,1,0.03
+cicatrix/pleura/apex/bilateral/round,1,0.03
+nodule/pleura/apex/bilateral/round,1,0.03
+density/lung/upper lobe/left/irregular,1,0.03
+infiltrate/lung/lingula/round,1,0.03
+opacity/lung/upper lobe/right/patchy/mild,1,0.03
+infiltrate/lung/upper lobe/right/mild,1,0.03
+pulmonary fibrosis/bilateral/diffuse,1,0.03
+"lung diseases, interstitial/bilateral/diffuse",1,0.03
+cardiac shadow/irregular,1,0.03
+medical device/breast/bilateral,1,0.03
+lung/blood vessels/left/prominent/mild,1,0.03
+shift/trachea/right/mild,1,0.03
+pulmonary atelectasis/base/left/patchy/mild,1,0.03
+calcified granuloma/lung/lower lobe/right/anterior,1,0.03
+diaphragm/elevated,1,0.03
+pleural effusion/bilateral/posterior/small,1,0.03
+pneumothorax/apex/left/small,1,0.03
+shift/trachea/right,1,0.03
+opacity/lung/upper lobe/right/interstitial,1,0.03
+pulmonary fibrosis/right/severe,1,0.03
+cicatrix/lung/apex/left,1,0.03
+thoracic vertebrae/right/degenerative/mild,1,0.03
+calcinosis/mediastinum/anterior,1,0.03
+infiltrate/lung/lingula/focal/round/small,1,0.03
+foreign bodies/breast/bilateral,1,0.03
+pulmonary artery/prominent/mild,1,0.03
+airspace disease/lung/left/retrocardiac,1,0.03
+costophrenic angle/posterior/blunted,1,0.03
+infiltrate/lung/left/interstitial,1,0.03
+costophrenic angle/right/blunted/chronic,1,0.03
+hydropneumothorax/left/large,1,0.03
+opacity/lung/lower lobe/right/diffuse,1,0.03
+lung/blood vessels/enlarged,1,0.03
+nodule/lung/middle lobe/right/multiple/small,1,0.03
+osteophyte/lumbar vertebrae/multiple,1,0.03
+calcinosis/coronary vessels/left,1,0.03
+arthritis/thoracic vertebrae/mild,1,0.03
+arthritis/severe,1,0.03
+opacity/lung/hilum/bilateral,1,0.03
+density/costophrenic angle/left/round/small,1,0.03
+opacity/lung/hilum/multiple/prominent/mild,1,0.03
+pneumonia/focal/multiple,1,0.03
+opacity/lung/base/right/interstitial,1,0.03
+granuloma/thorax/multiple,1,0.03
+mass/thorax/multiple,1,0.03
+opacity/ribs/left/anterior/round,1,0.03
+diaphragmatic eventration/mild,1,0.03
+opacity/lung/middle lobe/right/streaky,1,0.03
+density/lung/base/left/mild,1,0.03
+calcified granuloma/thorax,1,0.03
+cysts/humerus/left,1,0.03
+deformity/humerus/left,1,0.03
+surgical instruments/lung/apex/left,1,0.03
+opacity/lung/base/bilateral/reticular/multiple/mild,1,0.03
+lung/base/right/interstitial/prominent,1,0.03
+lung/interstitial/diffuse/prominent/mild,1,0.03
+pericardial effusion/severe,1,0.03
+opacity/lung/upper lobe/left/prominent,1,0.03
+bronchiectasis/upper lobe/bilateral,1,0.03
+bullous emphysema/lung/upper lobe/bilateral/severe,1,0.03
+granuloma/lung/multiple,1,0.03
+pneumonia/base/bilateral/patchy,1,0.03
+heart ventricles/left/prominent,1,0.03
+blood vessels/lung/prominent,1,0.03
+sclerosis/pleura/right,1,0.03
+opacity/lung/apex/left,1,0.03
+calcinosis/lung/lymph nodes/bilateral/multiple,1,0.03
+mediastinum/right/paratracheal/enlarged,1,0.03
+pulmonary atelectasis/streaky,1,0.03
+lung/bilateral/hypoinflation/mild,1,0.03
+density/lung/base/right/streaky/mild,1,0.03
+pulmonary fibrosis/apex/right/mild,1,0.03
+density/lung/round/multiple,1,0.03
+nodule/lung/lower lobe/bilateral/multiple,1,0.03
+nodule/lung/upper lobe/bilateral/multiple,1,0.03
+calcinosis/ribs/multiple,1,0.03
+pneumonectomy/lung/upper lobe/right,1,0.03
+opacity/lung/base/left/multiple,1,0.03
+pneumonia/multilobar,1,0.03
+opacity/lung/lingula/small,1,0.03
+spine/degenerative/moderate,1,0.03
+pulmonary fibrosis/lower lobe/left/interstitial,1,0.03
+infiltrate/lung/lower lobe/left/interstitial,1,0.03
+markings/lung/lower lobe/left/interstitial,1,0.03
+pleural effusion/bilateral/posterior,1,0.03
+opacity/lung/interstitial/prominent/mild,1,0.03
+calcinosis/abdomen/left/severe,1,0.03
+deformity/mediastinum/right,1,0.03
+deformity/heart/right,1,0.03
+medical device/right,1,0.03
+consolidation/lung/base/left/moderate,1,0.03
+infiltrate/lung/base/left/interstitial,1,0.03
+lung/base/right/obscured,1,0.03
+infiltrate/lung/base/pulmonary alveoli/left,1,0.03
+opacity/lung/retrocardiac/scattered/multiple,1,0.03
+opacity/lung/base/right/scattered/multiple,1,0.03
+spondylosis/thoracic vertebrae/multiple,1,0.03
+granulomatous disease/right,1,0.03
+costophrenic angle/obscured,1,0.03
+costophrenic angle/sulcus/posterior/obscured,1,0.03
+"catheters, indwelling/thorax/left",1,0.03
+"lung diseases, interstitial/mild",1,0.03
+diaphragm/bilateral/posterior/flattened/mild,1,0.03
+nodule/lung/upper lobe/left,1,0.03
+density/lung/base/left/retrocardiac,1,0.03
+"lung diseases, interstitial/bilateral/mild",1,0.03
+cicatrix/scattered/multiple,1,0.03
+opacity/scattered/multiple,1,0.03
+consolidation/lung/multilobar,1,0.03
+opacity/lung/lower lobe/right/large,1,0.03
+opacity/lung/middle lobe/right/large,1,0.03
+scoliosis/lumbar vertebrae/right/moderate,1,0.03
+hemothorax/left/small,1,0.03
+ribs/right/posterior/enlarged/mild,1,0.03
+mass/lung/apex/right,1,0.03
+thickening/pleura/upper lobe/right,1,0.03
+pleural effusion/upper lobe/right,1,0.03
+nodule/pleura/upper lobe/bilateral,1,0.03
+density/costophrenic angle/left/round,1,0.03
+calcified granuloma/lung/lower lobe/left/anterior,1,0.03
+calcified granuloma/thorax/right/small,1,0.03
+infiltrate/lung/upper lobe/right/round,1,0.03
+nodule/lung/upper lobe/right/round,1,0.03
+granuloma/lung/upper lobe/right/round/small,1,0.03
+opacity/pulmonary alveoli,1,0.03
+bullous emphysema,1,0.03
+pulmonary fibrosis/interstitial,1,0.03
+density/lung/base/bilateral,1,0.03
+"lung diseases, interstitial/diffuse",1,0.03
+calcified granuloma/lung/hilum/bilateral,1,0.03
+volume loss/lung/left/mild,1,0.03
+opacity/lung/base/left/interstitial/diffuse,1,0.03
+shoulder/right/prominent/mild,1,0.03
+cicatrix/lung/base/left/chronic,1,0.03
+opacity/lung/base/left/patchy/mild,1,0.03
+pulmonary fibrosis/lower lobe/bilateral,1,0.03
+pulmonary emphysema/bilateral,1,0.03
+pulmonary atelectasis/base/left/chronic,1,0.03
+lucency/diaphragm/left,1,0.03
+foreign bodies,1,0.03
+calcinosis/lung/hilum/lymph nodes/small,1,0.03
+calcinosis/lung/base/right/small,1,0.03
+thickening/pleura/apex/left/focal,1,0.03
+sutures/lung/apex/left,1,0.03
+pulmonary fibrosis/base/bilateral,1,0.03
+cardiac shadow/right/prominent,1,0.03
+density/lung/upper lobe/right/anterior/round,1,0.03
+opacity/lung/interstitial/prominent,1,0.03
+mass/thorax/left,1,0.03
+"fractures, bone/ribs/right/posterior/healed",1,0.03
+density/thorax/scattered,1,0.03
+costophrenic angle/blunted/chronic,1,0.03
+bone and bones/thorax/degenerative/mild,1,0.03
+calcinosis/bronchi/diffuse,1,0.03
+scoliosis/lumbar vertebrae/severe,1,0.03
+scoliosis/thoracic vertebrae/severe,1,0.03
+thickening/pleura/right/focal,1,0.03
+costophrenic angle/bilateral/blunted/chronic,1,0.03
+surgical instruments/lung/hilum/left,1,0.03
+airspace disease/lung/streaky,1,0.03
+mass/lung/upper lobe/right/large,1,0.03
+opacity/lung/posterior/streaky/mild,1,0.03
+calcified granuloma/lung/base/left/round,1,0.03
+airspace disease/lung/left/patchy,1,0.03
+"tube, inserted/thorax/left",1,0.03
+heart atria/bilateral/enlarged,1,0.03
+calcinosis/lung/hilum/lymph nodes/right/multiple,1,0.03
+cicatrix/cardiophrenic angle/left/small,1,0.03
+adipose tissue/right,1,0.03
+airspace disease/lung/bilateral/patchy/severe,1,0.03
+lung/left/hyperdistention,1,0.03
+"lung, hyperlucent/left",1,0.03
+pulmonary atelectasis/left/mild,1,0.03
+cicatrix/lung/upper lobe/hilum/left,1,0.03
+mass/lung/lingula,1,0.03
+airspace disease/lung/base/left/streaky/mild,1,0.03
+surgical instruments/multiple,1,0.03
+volume loss/lung/upper lobe/left,1,0.03
+nodule/lung/upper lobe/left/round,1,0.03
+"fractures, bone/humerus",1,0.03
+density/pleura/right/severe,1,0.03
+sutures/mediastinum,1,0.03
+opacity/lung/bilateral/interstitial/diffuse/prominent,1,0.03
+cicatrix/lung/base,1,0.03
+trachea/right/tortuous/mild,1,0.03
+cicatrix/costophrenic angle/sulcus/bilateral/chronic,1,0.03
+pulmonary atelectasis/costophrenic angle/bilateral,1,0.03
+opacity/costophrenic angle/sulcus/bilateral/streaky,1,0.03
+atherosclerosis/severe,1,0.03
+sulcus/right/posterior/blunted,1,0.03
+lucency/diaphragm,1,0.03
+mass/lung/lower lobe/left/round,1,0.03
+opacity/lung/upper lobe/left/small,1,0.03
+costophrenic angle/bilateral/obscured,1,0.03
+nodule/lung/bilateral/scattered,1,0.03
+calcinosis/lung/bilateral/scattered,1,0.03
+adipose tissue/lung/base/right,1,0.03
+spondylosis/spine,1,0.03
+"aortic aneurysm/aorta, thoracic",1,0.03
+aorta/retrocardiac/enlarged,1,0.03
+osteophyte/spine/multiple/mild,1,0.03
+calcinosis/spine,1,0.03
+lung/hypoinflation/moderate,1,0.03
+pleural effusion/lower lobe/left,1,0.03
+pneumonia/lower lobe/right/anterior,1,0.03
+foreign bodies/left,1,0.03
+costophrenic angle/blunted/mild,1,0.03
+opacity/lung/base/left/chronic/mild,1,0.03
+nodule/lung/bilateral/interstitial,1,0.03
+"fractures, bone/humerus/left",1,0.03
+nodule/lung/upper lobe/right/multiple,1,0.03
+medical device/spine,1,0.03
+foreign bodies/right,1,0.03
+pulmonary congestion/upper lobe/mild,1,0.03
+nodule/lung/hilum,1,0.03
+pulmonary edema/interstitial/diffuse,1,0.03
+density/lung/lower lobe/left/patchy/small,1,0.03
+density/lung/middle lobe/right/patchy,1,0.03
+density/lung/lower lobe/right/patchy,1,0.03
+opacity/lung/middle lobe/bilateral/focal/multiple,1,0.03
+sutures/lung/hilum/right,1,0.03
+density/lung/bilateral/round/small,1,0.03
+calcinosis/lung/bilateral/round/small,1,0.03
+opacity/lung/lower lobe/bilateral/patchy,1,0.03
+markings/lung/middle lobe/bilateral/interstitial,1,0.03
+arthritis/cervical vertebrae,1,0.03
+volume loss/lung/left,1,0.03
+cicatrix/thorax/left,1,0.03
+lung/right/hyperdistention,1,0.03
+density/costophrenic angle/right,1,0.03
+deformity/clavicle,1,0.03
+"fractures, bone/shoulder/right",1,0.03
+dislocations/shoulder/right,1,0.03
+calcified granuloma/lung/base/bilateral,1,0.03
+nodule/lung/lower lobe/bilateral/patchy,1,0.03
+thickening/lung/upper lobe/bronchi/left/scattered,1,0.03
+density/lung/lower lobe/bilateral/patchy,1,0.03
+diaphragm/right/elevated/chronic,1,0.03
+airspace disease/lung/base/right/streaky,1,0.03
+lung/hilum/lymph nodes/right/prominent,1,0.03
+density/lung/hilum/right/prominent,1,0.03
+nodule/lung/lower lobe/left/posterior,1,0.03
+"lung, hyperlucent/upper lobe/right",1,0.03
+opacity/lung/base/right/focal/abnormal,1,0.03
+markings/lung/base/interstitial/prominent/mild,1,0.03
+granuloma/lung/bilateral/scattered,1,0.03
+opacity/lung/bilateral/interstitial/prominent/mild,1,0.03
+epicardial fat/right/prominent,1,0.03
+"bone diseases, metabolic/degenerative/mild",1,0.03
+calcinosis/mitral valve/prominent,1,0.03
+opacity/lung/base/bilateral/focal/streaky,1,0.03
+"lung, hyperlucent/base/right",1,0.03
+"bone diseases, metabolic/thoracic vertebrae/diffuse",1,0.03
+humerus/degenerative/severe,1,0.03
+"aorta, thoracic/tortuous/severe",1,0.03
+markings/bronchovascular/severe,1,0.03
+infiltrate/lung/interstitial,1,0.03
+opacity/lung/hilum/bilateral/interstitial,1,0.03
+nipple shadow/lung/base/bilateral,1,0.03
+pulmonary emphysema/bilateral/chronic,1,0.03
+consolidation/lung/upper lobe/right/focal,1,0.03
+nodule/heart/left/small,1,0.03
+calcified granuloma/heart/left/small,1,0.03
+cicatrix/lung/lower lobe/bilateral,1,0.03
+airspace disease/lung/bilateral/patchy,1,0.03
+consolidation/lung/bilateral,1,0.03
+pleural effusion/right/severe,1,0.03
+thickening/pleura/right/mild,1,0.03
+hydropneumothorax/apex/right,1,0.03
+heart/apex/prominent,1,0.03
+thickening/heart ventricles,1,0.03
+pneumothorax/upper lobe/left/small,1,0.03
+infiltrate/lung/hilum/left,1,0.03
+pulmonary atelectasis/posterior/mild,1,0.03
+granuloma,1,0.03
+pulmonary emphysema/mild,1,0.03
+"lung, hyperlucent/apex",1,0.03
+markings/lung/interstitial/irregular,1,0.03
+implanted medical device/heart atria,1,0.03
+density/lung/lower lobe,1,0.03
+sulcus/posterior/blunted/mild,1,0.03
+implanted medical device/mitral valve,1,0.03
+markings/lung/interstitial/diffuse/mild,1,0.03
+"fractures, bone/clavicle/right/multiple",1,0.03
+mediastinal emphysema,1,0.03
+opacity/lung/base/pulmonary alveoli/bilateral/patchy,1,0.03
+opacity/lung/base/bilateral/interstitial/patchy,1,0.03
+thoracic vertebrae/degenerative/diffuse,1,0.03
+markings/lung/bilateral/interstitial/diffuse/prominent,1,0.03
+osteophyte/shoulder/bilateral/multiple,1,0.03
+opacity/retrocardiac/mild,1,0.03
+deformity/thoracic vertebrae/right/mild,1,0.03
+foreign bodies/clavicle/left,1,0.03
+pulmonary atelectasis/left/retrocardiac/focal,1,0.03
+pulmonary atelectasis/base/left/scattered,1,0.03
+cicatrix/lung/apex/mild,1,0.03
+opacity/ribs/left/round/multiple/small,1,0.03
+opacity/lung/upper lobe/left/round/multiple/small,1,0.03
+opacity/lung/base/left/chronic,1,0.03
+pleural effusion/bilateral/focal/moderate,1,0.03
+markings/lung/upper lobe/right/interstitial/focal,1,0.03
+opacity/lung/middle lobe/right/scattered,1,0.03
+sutures/sternum,1,0.03
+fibrosis/diffuse,1,0.03
+heart/obscured,1,0.03
+calcified granuloma/costophrenic angle/posterior,1,0.03
+thickening/lung/base/bilateral/interstitial,1,0.03
+calcified granuloma/small,1,0.03
+blister/lung/upper lobe/right,1,0.03
+nodule/pleura/left,1,0.03
+surgical instruments/neck/right,1,0.03
+shift/mediastinum/mild,1,0.03
+calcified granuloma/lung/middle lobe,1,0.03
+calcinosis/lung/base/left/multiple/small,1,0.03
+calcified granuloma/lung/scattered/multiple/small,1,0.03
+nodule/lung/scattered/multiple/small,1,0.03
+costophrenic angle/sulcus/bilateral/blunted/mild,1,0.03
+opacity/anterior,1,0.03
+markings/bilateral/bronchovascular,1,0.03
